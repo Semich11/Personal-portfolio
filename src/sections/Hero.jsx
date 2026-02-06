@@ -99,7 +99,7 @@ export const Hero = () => {
               <Button size="lg">
                 <a href="#contact">Contact Me</a> <ArrowRight className="w-5 h-5" />
               </Button>
-              <a href="/Christopher Obumneke Chima Resume.pdf" download>
+              <a href="/Christopher Obumneke Chima-Frontend.pdf" download>
                 <AnimatedBorderButton>
                   <Download className="w-5 h-5" />
                   Download CV
