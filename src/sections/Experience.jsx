@@ -1,40 +1,40 @@
 const experiences = [
   {
-    period: "2022 — Present",
-    role: "Senior Frontend Engineer",
-    company: "Tech Innovators Inc.",
+    period: "2024 — 2025",
+    role: "Ancestor (Graduate)",
+    company: "Semicolon Africa",
     description:
-      "Leading frontend architecture for a suite of fintech products. Implemented micro-frontend architecture, reduced bundle size by 40%, and mentored a team of 5 developers.",
-    technologies: ["React", "TypeScript", "Next.js", "GraphQL"],
+      "Completed an intensive software engineering program focused on building scalable web applications. Developed multiple frontend and full-stack projects using React and Next.js, applied component-based architecture principles, and collaborated in agile team environments to deliver production-ready solutions.",
+    technologies: ["React", "Java", "Python", "SQL", "Programming Design Pattern", "OOP", "Critical Thinking", "Design Thinking",],
     current: true,
   },
   {
-    period: "2020 — 2022",
-    role: "Frontend Engineer",
-    company: "Digital Solutions Co.",
+    period: "2022 — 2023",
+    role: "Lead Software Deveoper instructor",
+    company: "Learnerscorner",
     description:
-      "Built and maintained multiple React applications for enterprise clients. Introduced automated testing practices that improved code coverage to 85%.",
-    technologies: ["React", "Redux", "Jest", "Cypress"],
+      "Led software development training programs, teaching HTML, CSS, and JavaScript fundamentals. Mentored students through hands-on projects, guided them in building responsive web applications, and provided code reviews to improve problem-solving and frontend development skills.",
+    technologies: ["HTML", "CSS", "JAVASCRIPT",],
     current: false,
   },
   {
-    period: "2019 — 2020",
-    role: "Junior Developer",
-    company: "StartUp Labs",
+    period: "2021 — 2024",
+    role: "STEM Outreach Volunteer (Girls in Tech Program)",
+    company: "W.Tech",
     description:
-      "Contributed to the development of a SaaS platform from MVP to production. Collaborated with designers to implement pixel-perfect UI components.",
-    technologies: ["React", "Node.js", "MongoDB", "AWS"],
+      "Volunteered in initiatives aimed at encouraging young female students to pursue careers in STEM. Supported mentorship programs, participated in tech awareness workshops, and guided students in understanding foundational technology and problem-solving concepts.",
+    technologies: ["STEM Education", "Mentorship", "Public Speaking", "Community Outreach"],
     current: false,
   },
-  {
-    period: "2018 — 2019",
-    role: "Freelance Developer",
-    company: "Self-Employed",
-    description:
-      "Delivered custom web solutions for small businesses and startups. Built 15+ websites and applications, handling everything from design to deployment.",
-    technologies: ["JavaScript", "PHP", "WordPress", "MySQL"],
-    current: false,
-  },
+  // {
+  //   period: "2018 — 2019",
+  //   role: "Freelance Developer",
+  //   company: "Self-Employed",
+  //   description:
+  //     "Delivered custom web solutions for small businesses and startups. Built 15+ websites and applications, handling everything from design to deployment.",
+  //   technologies: ["JavaScript", "PHP", "WordPress", "MySQL"],
+  //   current: false,
+  // },
 ];
 
 export const Experience = () => {

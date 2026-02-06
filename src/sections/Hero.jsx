@@ -12,12 +12,15 @@ import { AnimatedBorderButton } from "../components/AnimatedBorderButton";
 const skills = [
   "React",
   "Next.js",
+  "Nestjs",
   "TypeScript",
   "Node.js",
   "GraphQL",
   "PostgreSQL",
+  "TypeOrm",
   "MongoDB",
   "Redis",
+  "Swagger",
   "Docker",
   "AWS",
   "Vercel",
@@ -85,8 +88,8 @@ export const Hero = () => {
                 </span>
               </h1>
               <p className="text-lg text-muted-foreground max-w-lg animate-fade-in animation-delay-200">
-                Hi, I'm Pedro Machado — a software engineer specializing in
-                React, Next.js, and TypeScript. I build scalable, performant web
+                Hi, I'm Christopher Chima — a software engineer specializing in
+                React, NestJs, and TypeScript. I build scalable, performant web
                 applications that users love.
               </p>
             </div>
@@ -94,20 +97,22 @@ export const Hero = () => {
             {/* CTAs */}
             <div className="flex flex-wrap gap-4 animate-fade-in animation-delay-300">
               <Button size="lg">
-                Contact Me <ArrowRight className="w-5 h-5" />
+                <a href="#contact">Contact Me</a> <ArrowRight className="w-5 h-5" />
               </Button>
-              <AnimatedBorderButton>
-                <Download className="w-5 h-5" />
-                Download CV
-              </AnimatedBorderButton>
+              <a href="/Christopher Obumneke Chima Resume.pdf" download>
+                <AnimatedBorderButton>
+                  <Download className="w-5 h-5" />
+                  Download CV
+                </AnimatedBorderButton>
+              </a>
             </div>
 
             {/* Social Links */}
             <div className="flex items-center gap-4 animate-fade-in animation-delay-400">
               <span className="text-sm text-muted-foreground">Follow me: </span>
               {[
-                { icon: Github, href: "#" },
-                { icon: Linkedin, href: "#" },
+                { icon: Github, href: "https://github.com/Semich11" },
+                { icon: Linkedin, href: "https://www.linkedin.com/in/christopher-chima-ab3305217/" },
                 { icon: Twitter, href: "#" },
               ].map((social, idx) => (
                 <a
@@ -132,8 +137,9 @@ export const Hero = () => {
               />
               <div className="relative glass rounded-3xl p-2 glow-border">
                 <img
-                  src="/profile-photo.jpg"
-                  alt="Pedro Machado"
+                  // src="/profile-photo.jpg"
+                  src="/folio-image-removebg-preview.png"
+                  alt="Christopher Chima"
                   className="w-full aspect-[4/5] object-cover rounded-2xl"
                 />
 

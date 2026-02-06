@@ -2,41 +2,42 @@ import { ArrowUpRight, Github } from "lucide-react";
 import { AnimatedBorderButton } from "@/components/AnimatedBorderButton";
 const projects = [
   {
-    title: "Fintech Dashboard",
+    title: "JSM Headphones Next.js + Sanity E-Commerce Store",
     description:
-      "A comprehensive financial analytics platform with real-time data visualization, portfolio management, and AI-powered insights.",
-    image: "/projects/project1.png",
-    tags: ["React", "Typescript", "NodeJS"],
-    link: "#",
-    github: "#",
+      "Developed a headless e-commerce storefront using Next.js (React) and Sanity CMS as the content backend. The application showcases dynamic data fetching, structured content from Sanity, component-based architecture, and responsive UI design. This project demonstrates my ability to build scalable, modern web applications with real-world capabilities such as product listing, content management integration, and production deployment.",
+    image: "/jsm_phone.png",
+    tags: ["Next.js", "Sanity", "Headless-CMS", "E-commerce", "CMS-integration"],
+    link: "https://ecommerce-nextjs-sanity-one.vercel.app/",
+    github: "https://github.com/Christopher04grit/ecommerce_next.js_sanity",
   },
   {
-    title: "E-Commerce Platform",
-    description:
-      "A full-featured e-commerce solution with inventory management, payment processing, and analytics dashboard.",
-    image: "/projects/project2.png",
-    tags: ["Next.js", "Stripe", "PostgreSQL", "Tailwind"],
-    link: "#",
-    github: "#",
+    title: "Finance Cap – Gamified Financial Inclusion Platform for Kids",
+    description:"Developed a gamified financial inclusion platform aimed at introducing children to foundational financial literacy concepts such as saving, budgeting, and responsible spending. The system leverages interactive UI patterns and game mechanics to increase engagement and understanding.\nThis project reflects my interest in using technology to bridge the financial literacy gap among young users, especially in emerging markets.",
+    
+    image: "/projects/Finance_cap.png",
+    tags: ["Next.js", "Authentication", "React-Dashboard", "Typescript", "Tailwind", "Progress tracking"],
+    link: "https://finance-cap.vercel.app/",
+    github: "https://github.com/Semich11/finance-cap",
   },
   {
-    title: "AI Writing Assistant",
+    title: "React Word Puzzle Game (Assembly Endgame)",
     description:
-      "An intelligent writing tool powered by GPT-4, helping users create better content faster.",
-    image: "/projects/project3.png",
-    tags: ["React", "OpenAI", "Python", "FastAPI"],
-    link: "#",
-    github: "#",
+      "Built a word puzzle game using React and Vite, focusing on dynamic UI updates, user interaction, and game logic. The application showcases practical skills in component organization, state handling with React hooks, and front-end development best practices.",
+    image: "/projects/Assemly_Endgame.png",
+    tags: ["Interactive UI", "State Management", "React Hooks", "Component-Based Architecture", "Conditional Rendering", "Event Handling"],
+    link: "https://assembly-endgame-deployment.vercel.app/",
+    github: "https://github.com/Semich11/Assembly_Endgame_Deployment",
   },
   {
-    title: "Project Management Tool",
+    title: "Tenzies – Interactive Dice Game (React + Vite)",
     description:
-      "A collaborative workspace for teams with real-time updates, task tracking, and integrations.",
-    image: "/projects/project4.png",
-    tags: ["Next.js", "Socket.io", "MongoDB", "Redis"],
-    link: "#",
-    github: "#",
+      "Developed an interactive dice game using React and Vite, focusing on efficient state management and component reusability. Implemented dynamic rendering logic to track game state, win conditions, and user interactions. The project demonstrates practical understanding of React hooks, immutable state updates, and UI-driven logic.",
+    image: "/projects/tenzies_game.png",
+    tags: ["React", "State_management", "Hooks"],
+    link: "https://deployed-tenzies.vercel.app/",
+    github: "https://github.com/Semich11/Deployed_Tenzies",
   },
+  
 ];
 
 export const Projects = () => {
@@ -104,17 +105,22 @@ export const Projects = () => {
               {/* Content */}
               <div className="p-6 space-y-4">
                 <div className="flex items-start justify-between">
+                  <a href={project.link}>
                   <h3 className="text-xl font-semibold group-hover:text-primary transition-colors">
                     {project.title}
                   </h3>
+                  </a>
+                  
+                  <a href={project.link}>
                   <ArrowUpRight
                     className="w-5 h-5 
                   text-muted-foreground group-hover:text-primary
                    group-hover:translate-x-1 
                    group-hover:-translate-y-1 transition-all"
                   />
+                  </a>
                 </div>
-                <p className="text-muted-foreground text-sm">
+                <p className="text-muted-foreground text-sm" style={{ whiteSpace: "pre-line" }}>
                   {project.description}
                 </p>
                 <div className="flex flex-wrap gap-2">
@@ -133,12 +139,12 @@ export const Projects = () => {
         </div>
 
         {/* View All CTA */}
-        <div className="text-center mt-12 animate-fade-in animation-delay-500">
+        {/* <div className="text-center mt-12 animate-fade-in animation-delay-500">
           <AnimatedBorderButton>
             View All Projects
             <ArrowUpRight className="w-5 h-5" />
           </AnimatedBorderButton>
-        </div>
+        </div> */}
       </div>
     </section>
   );
